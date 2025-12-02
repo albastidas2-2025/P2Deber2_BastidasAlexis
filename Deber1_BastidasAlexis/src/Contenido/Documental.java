@@ -10,6 +10,21 @@ public class Documental extends ContenidoAudiovisual {
         this.tema = tema;
         this.duracionMin = duracionMin;
     }
+    public String getTema() {
+        return tema;
+    }
+
+    public void setTema(String tema) {
+        this.tema = tema;
+    }
+
+    public int getDuracionMin() {
+        return duracionMin;
+    }
+
+    public void setDuracionMin(int duracionMin) {
+        this.duracionMin = duracionMin;
+    }
 
     @Override
     public void mostrarDetalles() {

@@ -10,6 +10,21 @@ public class Serie extends ContenidoAudiovisual {
         this.temporadas = temporadas;
         this.episodios = episodios;
     }
+    public int getTemporadas() {
+        return temporadas;
+    }
+
+    public void setTemporadas(int temporadas) {
+        this.temporadas = temporadas;
+    }
+
+    public int getEpisodios() {
+        return episodios;
+    }
+
+    public void setEpisodios(int episodios) {
+        this.episodios = episodios;
+    }
 
     @Override
     public void mostrarDetalles() {

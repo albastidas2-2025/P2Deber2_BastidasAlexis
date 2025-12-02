@@ -10,7 +10,19 @@ public class Pelicula extends ContenidoAudiovisual {
         this.director = director;
         this.duracion = duracion;
     }
+    public String getDirector() {
+        return director;
+    }
+    public void setDirector(String director) {
+        this.director = director;
+    }
+    public int getDuracion() {
+        return duracion;
+    }
 
+    public void setDuracion(int duracion) {
+        this.duracion = duracion;
+    }
     @Override
     public void mostrarDetalles() {
         System.out.println("\n--- PELÍCULA ---");
